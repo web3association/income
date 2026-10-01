@@ -12,29 +12,29 @@ Each transaction submitted and stored on a distributed ledger will generate a ce
 
 ## Percentage transaction fees are not necessary
 
-A percentage based network coin tax is one of the most reliable and predictable ways that a Web3 treasury could be funded over the long term. This tax would mean that the users with the most amount of coins would pay proportionally the most in tax.
+As discussed in the [income approaches](../income-approaches/) comparison, a network coin tax is one of the most reliable and predictable ways that a Web3 network and its treasury could be funded over the long term.
 
-If an ecosystem didn’t want to adopt a network coin tax it would have a problematic situation for generating meaningful income for the treasury over the long term.
+The implications of the adoption of a network coin tax would mean that transaction fees are no longer an important revenue source. Percentage fee based transactions would generally be more fair as people would be charged based on the amount of value they are transacting with. Fixed fees are problematic as they reward wealthier users at the expense of poorer users who pay a higher proportional fee. Percentage fees avoid this problem but they are still not a desirable solution.
 
-Fixed fee transactions are inherently unfair for the users with the least amount of coins. Those with less coins would proportionally pay the most in fees to the network. Those with the most coins would pay proportionally the least. A fixed fee model makes it easier for the wealthier users to remain wealthy whilst punishing the poorest users with higher proportional fees.
+A problem with percentage fees is they create an incentive for people with more liquidity and capital to transact on other networks where it is cheaper for them to do so. This is a misaligned incentive for the network as it wants to attract as much liquidity and transaction volume as possible. The network coin tax would handle the responsibility of generating income to pay for node operation. The transaction fee needs to be responsible for encouraging as much volume and usage as possible instead of trying to be an income source. This is why a percentage fee is not desirable in a world where network coin taxes have been adopted. The objective is instead to simply reduce the transaction fee as much as possible at all times.
 
-Combining a minimum fixed fee (to protect the network from spam) and a percentage transaction fee would be a fairer approach for generating income for the treasury. However this approach still faces the transaction deadweight loss problem. The larger the fees are the larger the incentive there is for people to use and migrate to other networks for daily transactions.
-
-Percentage transaction fees would also mean that the most active and valuable users in the network would be the only ones that would be contributing towards the treasury. The least active and least valuable users that buy and hold the network coin would contribute the least. The incentives are not fairly aligned with a transaction fee approach for generating treasury income as these inactive users are gaining all the benefits from the contributions that get made by active users.
-
-Percentage fee transactions will therefore be omitted from the transaction fee comparison due to the fact that a network coin tax is a far more effective and egalitarian approach for generating treasury income.
+Due to the implications of using a network coin tax, the consideration of a percentage fee has been omitted from the comparison of approaches below.
 
 
 
 ## Handling transaction spam
 
-Transaction fees could be considered a necessity for Web3 networks. Paying node operators with a network coin tax would not mean that transactions can then be free. If transactions were free it would create an easy attack vector for malicious actors as they could spam the network with transactions and make it unusable for other people. This type of attack is known as a denial of service attack.
+Transaction fees could be considered as a necessity for Web3 networks. Paying node operators with a network coin tax doesn't mean that transactions can suddenly become free. If transactions were free it would create an easy attack vector for malicious actors as they could spam the network with transactions and make it unusable for other people. This type of attack is known as a denial of service attack.
 
 Fees that are too low create a risk of inviting these denial of service attacks. Fees that are too high creates the risk that users migrate to other networks that are cheaper to use. Transaction fees will influence the overall usage and emergent behaviours across the networks due to the fact that transaction fees determine the actual cost of using the network on a daily basis.
 
 Web3 ecosystems need to consider how they can keep the fees as low as possible whilst also not creating opportunities for the network to be attacked.
 
-The simplest approach for handling the denial of service attack vector is ensuring that all transactions have a minimum fixed fee. This fixed fee will be used to help pay for the node operator costs for handling the transaction that was submitted. Providing the transaction fee model is profitable for the node operator there would be a lower risk of a prolonged denial of service attack due to the fact that it would be profitable for node operators to continue processing the spammed transactions. The problem with a minimum fixed fee solution is it has the most negative impact on the poorest users in the network, as every transaction they submit will need to pay this fee.
+The simplest approach for handling the denial of service attack vector is ensuring that all transactions have a minimum fixed fee. This fixed fee is not required for handling the cost of node operation as this could be handled by the income that gets generated by a network coin tax. The sole purpose of the fixed fee is to deter people from attacking the network with spam. The fee might be based on the actual cost of a single transaction which could be calculated based off the total node operator cost that is divided by the average number of transactions being made. The total utilisation of the node operators could also be used to influence what that fixed fee could be.
+
+A network that can horizontally scale could therefore handle a growing amount of spam if the fixed fee paid for the expansion of the node operation required to facilitate the transactions. The transaction spam should therefore not jeopradise the networks operational stability.
+
+The obvious problem with a minimum fixed fee solution is it has the most negative impact on the poorest users in the network, as every transaction they submit will need to pay this fee. Due to this factor it is of paramount important to reduce this fee as much as possible whilst achieving the desired outcome of protecting the network. Even small reductions in this fee could have a meaningful impact on improving the lives of the poorest users of the network.
 
 
 
