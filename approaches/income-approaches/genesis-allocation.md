@@ -1,45 +1,56 @@
 ---
 description: >-
-  Assets that have been allocated to an ecosystems treasury at the genesis of
-  the network
+  Part of the coin supply is set aside for the treasury before the network
+  launches. Score: 21 out of 25.
 ---
 
 # Genesis allocation
 
 <div align="left"><figure><img src="../../.gitbook/assets/income-genesis.png" alt="" width="225"><figcaption></figcaption></figure></div>
 
-A genesis allocation means that at the beginning of the network a percentage of the total coin supply will be allocated to the ecosystem's treasury. The founding entities might have full control over how these coins get used in the short and medium term. Over the long term the coins will either be allocated towards different initiatives that get funded or the stewardship over the remaining coins will usually be pushed towards the community so that they can govern how the remaining coins get used rather than centralised actors. A genesis treasury allocation can help with bootstrapping the ecosystem by funding different protocols and applications that bring new use cases to the network. These initiatives could help with generating more demand for the network. Some ecosystems might decide to try and manage these assets over a much longer time horizon by only using a small percentage of the allocation each year to help fund ecosystem initiatives.
+With a genesis allocation, a share of the network's total coin supply is set aside for the treasury when the network launches. The founding entities may control how these coins are used in the short and medium term. Over time, the coins are either spent on funded initiatives or control of what remains passes to the community, so that the community rather than a central group decides how they are used.
+
+A genesis allocation can bootstrap a network by funding protocols and applications that bring new uses and create demand. Some networks spend only a small share of the allocation each year, so that it lasts much longer.
 
 
 
-**Very high short term income potential (Score - 5)**
+## Scores
 
-A genesis allocation of coins dedicated to supporting the ecosystem's development would mean that funds would be quickly available from the start of the network's launch. These coins could then be used to help with maintaining and improving the network. Coins might gradually become available based on a defined release schedule.
-
-
-
-**Very low long term income potential (Score - 1)**
-
-A genesis allocation does not provide any future income streams for the ecosystem's treasury. The genesis allocation of treasury assets could have a long term impact if they are slowly used over time however this approach does not generate future income.
-
-
-
-**Very low incentive complexities (Score - 5)**
-
-The allocated genesis assets could be used for any impactful initiatives that require funding. There aren’t any obvious incentive complexities as these assets have been allocated before the launch of the network and set aside for this specific purpose for the benefit of the wider ecosystem. These assets are not being taken from anyone and the source of the income would also not be influenced by certain community members more than any others. All coin holders of the network could participate in determining how the genesis assets are used if governance control is pushed towards the community.
+| Factor                      | Score            | Why                                        |
+| --------------------------- | ---------------- | ------------------------------------------ |
+| Short-term income potential | 5                | Funds are available from launch            |
+| Long-term income potential  | 1                | It creates no future income                |
+| Incentive complexity        | 5                | Set aside in advance for the whole network |
+| Malicious actor risk        | 5                | Fixed before the network launches          |
+| Transaction deadweight loss | 5                | No effect on transactions                  |
+| **Total**                   | **21 out of 25** |                                            |
 
 
 
-**Very low malicious actor risks (Score - 5)**
+## Short-term income potential: Very high
 
-The genesis assets are already pre-determined prior to the launch of the network. The assets are then available for the ecosystem to use to maintain and improve the network and wider ecosystem.
-
-
-
-**Very low transaction deadweight loss (Score - 5)**
-
-The allocated genesis coins for the treasury are already pre-determined prior to the launch of the network. This allocation should not have any impact on reducing the number of transactions that get submitted on the network.
+Coins set aside at genesis are available from the moment the network launches, ready to help maintain and improve it. They may be released gradually on a set schedule.
 
 
 
-**Total score = 21 / 25**
+## Long-term income potential: Very low
+
+A genesis allocation provides no future income. Spending it slowly can spread its impact over many years, but it does not generate anything new.
+
+
+
+## Incentive complexity: Very low
+
+The coins can fund any impactful initiative. They were set aside before launch for the benefit of the whole network, so they are not taken from anyone, and no community member has more say over where they came from than another. If governance passes to the community, every coin holder can take part in deciding how they are used.
+
+
+
+## Malicious actor risk: Very low
+
+The allocation is fixed before the network launches. It is then available to maintain and improve the network and the wider ecosystem.
+
+
+
+## Transaction deadweight loss: Very low
+
+Because the allocation is fixed before launch, it should not reduce the number of transactions on the network.

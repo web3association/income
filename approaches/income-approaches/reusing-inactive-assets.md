@@ -1,45 +1,56 @@
 ---
 description: >-
-  Dormant and inactive assets could be reused by an ecosystem to generate income
-  for the treasury
+  Accounts left unused for many years are charged, so that their coins
+  eventually return to use. Score: 18 out of 25.
 ---
 
 # Inactivity tax
 
 <div align="left"><figure><img src="../../.gitbook/assets/income-reusing-inactive-assets.png" alt="" width="225"><figcaption></figcaption></figure></div>
 
-After long periods of inactivity a wallet could be taxed and the coins that get collected could be reused as a form of income for the ecosystem's treasury. This income approach could be effective at preventing the accumulation of deadweight assets that make a network deflationary over time due to people losing access to their wallets. This can happen due to lost passwords or when people pass away and don’t set up any process for their family to claim their assets. Reusing the inactive network coins could help with ensuring that the total supply of coins is always eventually available in the ecosystem. An ecosystem will need to decide what length of time makes sense before this taxation starts to occur and whether the taxation amount should be a fixed amount or progressively increase over time. There are a number of approaches that could be used. One ecosystem might decide to remove all of the assets from an inactive wallet after 10 years of inactivity whereas another ecosystem might decide to tax 1, 5 or 10 coins in any dormant wallet each and every year after 5 years of inactivity.
+An inactivity tax charges accounts that have been inactive for a long time, and the coins collected become income for the treasury. People lose access to accounts when they forget passwords, or when they die without arranging for their family to claim their assets. Lost coins can never be used again, which shrinks the usable supply and makes the network deflationary over time. Reusing them makes sure the whole coin supply is eventually available to the network.
+
+A network needs to decide how long an account must be inactive before it is taxed, and whether the charge is a fixed amount or rises over time. One network might take all the coins in an account after 10 years of inactivity. Another might take 1, 5 or 10 coins a year from any account that has been dormant for more than 5 years.
 
 
 
-**Very low short term income potential (Score - 1)**
+## Scores
 
-Reusing inactive coins means the wallets need to be inactive for a moderate to long period of time. This means that this approach would not be very useful for generating any income in the short term.
-
-
-
-**Moderate long term income potential (Score - 3)**
-
-As the ecosystem grows there could be an increasing number of users that lose access to their wallets due to forgetting their password or due to someone passing away that hasn’t given any relatives or friends the ability to access their assets. As the number of these types of events grow over time there is an increased probability that a stream of income could be generated. The amount of income generated from this approach could be limited as an increasing number of solutions could emerge that ensure someone's assets never get lost due to the use of backup solutions and multi-signature approaches that could give family and friends better access to any lost or dormant assets. Even if these solutions do emerge this approach could still be an effective supplementary approach to generate income and it can also help with preventing coins from becoming increasingly lost and unusable over time.
-
-
-
-**Very low incentive complexities (Score - 5)**
-
-There is low income generating complexity regarding when inactive coins are taxed. The wallet is provably dormant and the assets have not been used for a long period of time.
+| Factor                      | Score            | Why                                                    |
+| --------------------------- | ---------------- | ------------------------------------------------------ |
+| Short-term income potential | 1                | Accounts must be inactive for years first              |
+| Long-term income potential  | 3                | A steady supplement as lost accounts build up          |
+| Incentive complexity        | 5                | Only provably dormant accounts are taxed               |
+| Malicious actor risk        | 5                | Bad actors have no reason to leave accounts dormant    |
+| Transaction deadweight loss | 4                | Encourages use, unless the waiting period is too short |
+| **Total**                   | **18 out of 25** |                                                        |
 
 
 
-**Very low malicious actor risks (Score - 5)**
+## Short-term income potential: Very low
 
-The wallets that are inactive and end up having their assets reclaimed by the network would have no increased influence over how assets get disbursed or if they did it would only be proportional to the tax that they have contributed. There is no incentive for bad actors to leave wallets dormant so this income approach doesn’t create any obvious malicious actor risks to be concerned with. The only main area of concern is ensuring the community is actively involved in any decisions about changing the parameters that are used that determine when and how much is collected from inactive wallets.
-
-
-
-**Low transaction deadweight loss (Score - 4)**
-
-Inactive wallets would not be creating transactions and this income approach would be incentivising them to use the wallet and create transactions rather than the opposite. This income approach should help with generating new transactions rather than network coins being sat idle in an unused account. If the parameters of this taxation approach meant that the tax was happening too soon it could cause some deadweight loss as some people might decide to avoid the network entirely due to the inactivity tax.
+Accounts have to be inactive for a moderate to long time before they are taxed, so the approach raises almost nothing in the short term.
 
 
 
-**Total score = 18 / 25**
+## Long-term income potential: Moderate
+
+As a network grows, more users lose access to their accounts, through forgotten passwords or deaths that leave no one able to reach the assets. The more often this happens, the more income the tax can provide. The amount may be limited, because backup tools and multi-signature accounts will increasingly let family and friends recover lost or dormant assets. Even so, the tax can still provide useful extra income, and it stops coins from steadily becoming lost and unusable.
+
+
+
+## Incentive complexity: Very low
+
+The tax applies only when an account is provably dormant and its assets have not been used for a long time, so raising income this way is simple.
+
+
+
+## Malicious actor risk: Very low
+
+Accounts whose coins are reclaimed gain no extra influence over how funds are spent, or only in proportion to the tax they have paid. Bad actors have no reason to leave accounts dormant, so the approach creates no obvious risks. The main concern is making sure the community takes part in any decision to change when, and how much, is collected from inactive accounts.
+
+
+
+## Transaction deadweight loss: Low
+
+Inactive accounts make no transactions, and the tax encourages their owners to use them rather than leave coins idle, so it should increase transactions rather than reduce them. If the waiting period were too short, though, some people might avoid the network because of the tax.

@@ -1,47 +1,56 @@
 ---
-description: Donations from an ecosystems community members
+description: >-
+  Community members voluntarily give their own assets to fund the network.
+  Score: 13 out of 25.
 ---
 
 # Donations
 
 <div align="left"><figure><img src="../../.gitbook/assets/income-donations.png" alt="" width="225"><figcaption></figcaption></figure></div>
 
-Donations mean that community members would be voluntarily giving their own assets to help fund the different initiatives that could benefit the ecosystem. Donations could be handled in a few ways. Donations could be sent to a central pot that helps to pay for different initiatives that is then decided by the community or the people who donate the assets could send their donations directly to the contributors who they want to support. Ecosystems such as Bitcoin currently adopt a donation based approach which means the ecosystem relies on the social layer of the network for donations that can help to fund any development initiatives that maintain and improve the network.
+With donations, community members voluntarily give their own assets to fund initiatives that benefit the network. Donations can go into a shared pot, with the community deciding how it is spent, or straight to the contributors each donor wants to support. Bitcoin works this way: the work that maintains and improves it relies on donations from its community.
 
 
 
-**Low short term income potential (Score - 2)**
+## Scores
 
-Donations from community members or from projects building in the ecosystem would be needed to fund any ongoing network and infrastructure development efforts. For new and smaller ecosystems that have a low number of launched projects this could mean there are a limited number of people who will be involved and willing to donate their own assets to support ecosystem initiatives. Limited funding in the short term could result in a much higher risk that development efforts could stagnate due to being underfunded. If the surrounding environment suddenly changes or new requirements emerge there is a concern that the biggest problems and opportunities might not get addressed due to a potential lack of funding for compensating the necessary contribution effort.
-
-
-
-**Low long term income potential (Score - 2)**
-
-Relying on donations over the long term is a risky proposition for the sustainability of a global network. The passionate early adopters of the technology could eventually become outnumbered by regular users that might be far less willing to send their own assets to support the network. Other ecosystems that adopt other more reliable income approaches beyond donations could have a serious advantage over the networks that rely heavily on the limited amount of income that they are able to generate through donations. Relying on donations means fully relying on the community to self organise and donate their coins to support any important development efforts in the ecosystem. Adopted by itself, this approach could meaningfully increase the overall effort and complexity involved in maintaining and improving the ecosystem over the long term.
-
-
-
-**Very high incentive complexities (Score - 1)**
-
-Community participation and ongoing effort would be needed to convince people to donate to the treasury as this would be an entirely optional contribution. Income achieved with a donation based approach can increase the complexities around the lack of fairness about who is paying for the ecosystems maintenance and improvement and who isn’t. Donations make it easy to have a free-rider problem.
-
-Community members could donate much less or much more than others. Community members would have little incentive to donate to the network unless they want to or if they feel they depend on its success. This would likely not be the case if they are able to easily migrate to other ecosystems that already exist.
-
-Another incentive complexity that could emerge is if wealthy individuals in the ecosystem donate far more than others towards supporting the ecosystem's network development efforts. These donations could give these individuals a large amount of influence over the network. Contributors have the incentive to ensure they continue to get paid, and this incentive could mean development efforts that lead to changes that are more beneficial for the people donating than the other users in the ecosystem.
+| Factor                      | Score            | Why                                                             |
+| --------------------------- | ---------------- | --------------------------------------------------------------- |
+| Short-term income potential | 2                | Few people may donate to a new network                          |
+| Long-term income potential  | 2                | Early enthusiasts are outnumbered by users less willing to give |
+| Incentive complexity        | 1                | Optional giving creates free riders and uneven influence        |
+| Malicious actor risk        | 3                | A few large donors can steer development                        |
+| Transaction deadweight loss | 5                | Giving is optional, so transactions are unaffected              |
+| **Total**                   | **13 out of 25** |                                                                 |
 
 
 
-**Moderate malicious actor risks (Score - 3)**
+## Short-term income potential: Low
 
-Malicious actors could benefit from situations where most people are not donating towards the ecosystem's treasury. If this is the case then the people that do donate could have a large influence over how the network is maintained and improved as contributors might fully rely on these donations. This could create an attack vector for malicious actors to try and push through changes that benefit them more than they benefit the other members of the ecosystem. Relying on donations as a form of treasury income could result in an increasing amount of influence from wealthy individuals that are able to more easily make larger and more regular donations.
-
-
-
-**Very low transaction deadweight loss (Score - 5)**
-
-Donations would not cause any deadweight loss as they are an optional contribution. People would only donate if they want to and they would decide the amount they want to contribute themselves. This income approach shouldn’t have much impact on the overall number of transactions.
+A new or small network has few launched projects, so few people are involved and willing to donate their own assets. With little funding in the short term, development is more likely to stall. If circumstances change suddenly or new requirements appear, the most important problems and opportunities may go unaddressed for lack of money to pay contributors.
 
 
 
-**Total score = 13 / 25**
+## Long-term income potential: Low
+
+Relying on donations over the long term is risky for a global network. The enthusiasts who adopt a network early may eventually be outnumbered by everyday users who are far less willing to give their own assets. Networks that use more reliable sources of income could gain a serious advantage over those that depend on donations. Relying on donations alone leaves the community to organise itself and give coins for every important piece of work, which adds considerably to the effort of maintaining and improving the network.
+
+
+
+## Incentive complexity: Very high
+
+Donating is entirely optional, so persuading people to give takes continual effort. Some community members give much more than others, and many give nothing while benefiting from what others pay for, a free-rider problem. People have little reason to give unless they want to or feel they depend on the network's success, and that is unlikely when they can easily move to another network.
+
+Wealthy individuals who give far more than others could gain a large influence over the network. Contributors want to keep being paid, so they may favour changes that benefit their largest donors over other users.
+
+
+
+## Malicious actor risk: Moderate
+
+When most people do not donate, the few who do can gain a large influence over how the network is maintained and improved, because contributors depend on them. A malicious actor could use this to push through changes that benefit them more than the rest of the community. Over time, wealthy individuals who can make larger and more regular donations could gain more and more influence.
+
+
+
+## Transaction deadweight loss: Very low
+
+Donations are optional. People give only if they want to and choose how much, so donating should have little effect on the number of transactions.
