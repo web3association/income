@@ -1,9 +1,3 @@
----
-description: >-
-  How a Web3 network's treasury can raise income, and which approaches work
-  best.
----
-
 # Overview
 
 <figure><img src=".gitbook/assets/income-header.png" alt=""><figcaption></figcaption></figure>
