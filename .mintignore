@@ -1,10 +1,6 @@
-# Exclude GitBook source directory, agent instructions, and repo tooling from Mintlify publishing
+# Exclude GitBook source directory and repo tooling from Mintlify publishing
 income/
 .gitbook.yaml
 gitbook-docs.yaml
 scripts/
 .github/
-.agents/
-AGENTS.md
-CLAUDE.md
-GEMINI.md
