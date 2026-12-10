@@ -6,7 +6,7 @@ description: >-
 
 # How the approaches are scored
 
-Each income approach is scored out of 5 against the five factors below. All five are treated as very important, so each has a maximum score of 5 and the highest possible total is 25. The Funding and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/how-approaches-are-compared) in full.
+Each income approach is scored out of 5 against the five factors below. All five are treated as very important, so each has a maximum score of 5 and the highest possible total is 25. The Funding and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
 
 

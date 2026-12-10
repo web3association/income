@@ -1,0 +1,48 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Income",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#287549",
+    "light": "#287549",
+    "dark": "#287549"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Income",
+        "pages": [
+          "overview"
+        ]
+      },
+      {
+        "group": "Income approaches",
+        "pages": [
+          {
+            "group": "Income approaches compared",
+            "root": "approaches/income-approaches",
+            "pages": [
+              "approaches/income-approaches/income-factors-for-consideration",
+              "approaches/income-approaches/donations",
+              "approaches/income-approaches/genesis-allocation",
+              "approaches/income-approaches/transaction-fees",
+              "approaches/income-approaches/network-coin-tax",
+              "approaches/income-approaches/reusing-inactive-assets"
+            ]
+          },
+          "approaches/transaction-fee-approaches",
+          "approaches/network-coin-tax-approaches"
+        ]
+      },
+      {
+        "group": "🔗 Related resources",
+        "pages": [
+          "related-resources/treasuries",
+          "related-resources/funding",
+          "related-resources/governance"
+        ]
+      }
+    ]
+  }
+}

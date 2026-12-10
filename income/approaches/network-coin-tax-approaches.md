@@ -6,7 +6,7 @@ description: >-
 
 # Designing a network coin tax
 
-A network coin tax is the most promising way for a Web3 smart contract platform to raise treasury income over the long term. Three choices shape how it works: what it covers, how often it is collected and how much it charges. [Money](https://money.economy2.org) develops the full design, which it calls a holding charge or demurrage, in its [recommended implementation](https://app.gitbook.com/s/xwjyaRb9UzRquIkd6xoH/web3-network-coins/recommended-demurrage-implementation).
+A network coin tax is the most promising way for a Web3 smart contract platform to raise treasury income over the long term. Three choices shape how it works: what it covers, how often it is collected and how much it charges. [Money](https://money.economy2.org) develops the full design, which it calls a holding charge or demurrage, in its [recommended implementation](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation).
 
 
 
