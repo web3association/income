@@ -10,7 +10,7 @@ description: >-
 
 With donations, community members voluntarily give their own assets to fund initiatives that benefit the network. Donations can go into a shared pot, with the community deciding how it is spent, or straight to the contributors each donor wants to support. Bitcoin works this way: the work that maintains and improves it relies on donations from its community.
 
-
+<br>
 
 ## Scores
 
@@ -23,19 +23,19 @@ With donations, community members voluntarily give their own assets to fund init
 | Transaction deadweight loss | 5                | Giving is optional, so transactions are unaffected              |
 | **Total**                   | **13 out of 25** |                                                                 |
 
-
+<br>
 
 ## Short-term income potential: Low
 
 A new or small network has few launched projects, so few people are involved and willing to donate their own assets. With little funding in the short term, development is more likely to stall. If circumstances change suddenly or new requirements appear, the most important problems and opportunities may go unaddressed for lack of money to pay contributors.
 
-
+<br>
 
 ## Long-term income potential: Low
 
 Relying on donations over the long term is risky for a global network. The enthusiasts who adopt a network early may eventually be outnumbered by everyday users who are far less willing to give their own assets. Networks that use more reliable sources of income could gain a serious advantage over those that depend on donations. Relying on donations alone leaves the community to organise itself and give coins for every important piece of work, which adds considerably to the effort of maintaining and improving the network.
 
-
+<br>
 
 ## Incentive complexity: Very high
 
@@ -43,13 +43,13 @@ Donating is entirely optional, so persuading people to give takes continual effo
 
 Wealthy individuals who give far more than others could gain a large influence over the network. Contributors want to keep being paid, so they may favour changes that benefit their largest donors over other users.
 
-
+<br>
 
 ## Malicious actor risk: Moderate
 
 When most people do not donate, the few who do can gain a large influence over how the network is maintained and improved, because contributors depend on them. A malicious actor could use this to push through changes that benefit them more than the rest of the community. Over time, wealthy individuals who can make larger and more regular donations could gain more and more influence.
 
-
+<br>
 
 ## Transaction deadweight loss: Very low
 

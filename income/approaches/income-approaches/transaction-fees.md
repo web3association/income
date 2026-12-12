@@ -17,7 +17,7 @@ Transaction fees can fund the treasury in two ways:
 
 People tend to move to the cheapest network over time, so the scores below assume the second way. An added charge may make more sense while a network is growing, when raising treasury income matters more than keeping fees at a minimum. [Designing transaction fees](../transaction-fee-approaches.md) looks at how fees should be set when a network coin tax funds the treasury instead.
 
-
+<br>
 
 ## Scores
 
@@ -30,19 +30,19 @@ People tend to move to the cheapest network over time, so the scores below assum
 | Transaction deadweight loss | 4                | Low while fees are kept to a minimum                    |
 | **Total**                   | **15 out of 25** |                                                         |
 
-
+<br>
 
 ## Short-term income potential: Low
 
 A new network usually has few transactions, so fees raise little. Some income is possible, but a meaningful amount needs the network to grow and attract much more use.
 
-
+<br>
 
 ## Long-term income potential: Moderate
 
 The treasury can earn a moderate amount once fees exceed the cost of paying node operators. But the network will keep trying to make fees as low as possible, so there is no guarantee of much income. The number of transactions can also vary widely, which makes the income unreliable.
 
-
+<br>
 
 ## Incentive complexity: High
 
@@ -50,13 +50,13 @@ Everyone who transacts pays fees that help fund the treasury. This is a simple w
 
 It also creates an incentive to invest in the network but transact somewhere cheaper, gaining from other people's contributions while avoiding the fees they pay. Holders who leave their coins idle make the economy more stagnant and contribute least, yet still benefit from everyone else. The approach rewards passive holders most and penalises the most active and important users: the people who actually use the network regularly.
 
-
+<br>
 
 ## Malicious actor risk: Low
 
 Everyone pays the same fees under the chosen fee model. A high enough minimum fee is needed to stop spam transactions that could overwhelm the network. Beyond that, users gain nothing by changing how many transactions they make or how much they send. The main way to game the approach is to hold the coin without transacting, so as to avoid fees, and to use cheaper networks wherever possible.
 
-
+<br>
 
 ## Transaction deadweight loss: Low
 
