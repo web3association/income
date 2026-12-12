@@ -5,8 +5,6 @@ description: "The main choices in designing a network coin tax: what it covers, 
 
 A network coin tax is the most promising way for a Web3 smart contract platform to raise treasury income over the long term. Three choices shape how it works: what it covers, how often it is collected and how much it charges. [Money](https://money.economy2.org) develops the full design, which it calls a holding charge or demurrage, in its [recommended implementation](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation).
 
-
-
 ## What the tax covers
 
 If people could avoid the tax by moving their coins to a particular kind of account or contract, many would do so, and a market would grow in tools to help them. The tax should therefore apply to every account and contract across the network, so that it cannot be avoided and everyone is treated equally. Anyone who holds the coin and uses the network needs to take it into account.
@@ -14,8 +12,6 @@ If people could avoid the tax by moving their coins to a particular kind of acco
 Money adds one refinement: reduced, but never zero, rates for coins that directly support the network, such as coins staked to secure it or provided as exchange liquidity. Any reduction should depend on the function the coins perform, not on who holds them.
 
 Contracts can still guarantee that a set amount of coins will be available to someone on a future date. They simply need to hold enough extra coins to cover the tax that will be charged until then. Contracts can also let people top up their balance later, which may be needed if the tax rate changes after the contract is created.
-
-
 
 ## How often it is collected
 
@@ -28,8 +24,6 @@ With a daily tax, each charge is so small that there is little reason to rush to
 Small, frequent charges are therefore best. Possible intervals include every 1, 2, 4, 6, 8, 12 or 24 hours. Money suggests expressing the tax as an annual rate that builds up in small increments, settled either at regular intervals or whenever a balance is used, as long as both give the same predictable result.
 
 The right interval also depends on how much it costs to collect the tax across the network. Collecting more often smooths behaviour but costs more to run, so the two need balancing. Experiments that measure the cost of collection and its effect on behaviour and transaction volumes would help find the best interval.
-
-
 
 ## How much it charges
 
