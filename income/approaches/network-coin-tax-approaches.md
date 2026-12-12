@@ -8,7 +8,7 @@ description: >-
 
 A network coin tax is the most promising way for a Web3 smart contract platform to raise treasury income over the long term. Three choices shape how it works: what it covers, how often it is collected and how much it charges. [Money](https://money.economy2.org) develops the full design, which it calls a holding charge or demurrage, in its [recommended implementation](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation).
 
-
+<br>
 
 ## What the tax covers
 
@@ -18,7 +18,7 @@ Money adds one refinement: reduced, but never zero, rates for coins that directl
 
 Contracts can still guarantee that a set amount of coins will be available to someone on a future date. They simply need to hold enough extra coins to cover the tax that will be charged until then. Contracts can also let people top up their balance later, which may be needed if the tax rate changes after the contract is created.
 
-
+<br>
 
 ## How often it is collected
 
@@ -32,7 +32,7 @@ Small, frequent charges are therefore best. Possible intervals include every 1, 
 
 The right interval also depends on how much it costs to collect the tax across the network. Collecting more often smooths behaviour but costs more to run, so the two need balancing. Experiments that measure the cost of collection and its effect on behaviour and transaction volumes would help find the best interval.
 
-
+<br>
 
 ## How much it charges
 

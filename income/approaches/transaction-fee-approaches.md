@@ -8,7 +8,7 @@ description: >-
 
 Every transaction submitted to a Web3 network uses resources to process, verify and store information. Transaction fees usually help pay the node operators who provide those resources. They also discourage transaction spam and help manage demand when capacity is limited. If a network funds its operations through a network coin tax, the purpose of transaction fees changes: rather than raising income, they should mainly protect the network while keeping productive use as affordable as possible.
 
-
+<br>
 
 ## The four fee approaches
 
@@ -19,7 +19,7 @@ Every transaction submitted to a Web3 network uses resources to process, verify 
 
 These approaches can be combined. For example, a network could use a low fixed fee in normal conditions and adjust it temporarily during congestion.
 
-
+<br>
 
 ## When a network coin tax funds the network
 
@@ -29,7 +29,7 @@ This separates two objectives: **funding the network** and **protecting its capa
 
 The goal then becomes keeping fees as low as possible without making the network less reliable. More productive use should be welcomed, rather than treated as a chance to take more income from users.
 
-
+<br>
 
 ## Preventing transaction spam
 
@@ -41,7 +41,7 @@ A future identity solution could offer another way. If the network could reliabl
 
 Until a suitable alternative exists, a minimum transaction fee remains a practical safeguard.
 
-
+<br>
 
 ## Why a fixed minimum fee is needed
 
@@ -51,7 +51,7 @@ A fixed minimum is therefore essential to closing that loophole. Its level shoul
 
 Fixed fees still weigh more heavily on small transactions, which particularly affects poorer users. They should be reduced wherever it is safe to do so. Scalable infrastructure helps, by letting the network support more activity without making ordinary transactions expensive.
 
-
+<br>
 
 ## Percentage fees
 
@@ -63,7 +63,7 @@ If a network coin tax already funds operations, there is little reason to add th
 
 A low fixed fee based on cost is therefore the more practical starting point: enough cost to discourage spam, without a charge that grows with the value transferred. A suitable identity-based alternative could eventually help reduce or remove even that minimum fee.
 
-
+<br>
 
 ## Finality fees
 
@@ -75,7 +75,7 @@ Where sharding and horizontal scaling let capacity grow with demand, the better 
 
 These techniques do not remove every bottleneck, but they weaken the case for making paid priority a permanent feature. Expanding capacity is generally better than making users bid against one another for access.
 
-
+<br>
 
 ## Demand fees
 
@@ -89,7 +89,7 @@ When the network is quiet, the fee could fall below its normal cost-based level,
 
 The aim should be a level of use that lets the network run efficiently while leaving room for growth and unexpected activity, not running at full capacity all the time. Demand-based changes should protect that balance rather than become another way to maximise revenue. Because higher fees also affect legitimate users, increases should be limited and reversed as capacity becomes available.
 
-
+<br>
 
 ## Summary
 
