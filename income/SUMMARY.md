@@ -14,7 +14,7 @@
 * [Designing transaction fees](approaches/transaction-fee-approaches.md)
 * [Designing a network coin tax](approaches/network-coin-tax-approaches.md)
 
-## 🔗 Related resources <a href="#links" id="links"></a>
+## 🔗 Related topics <a href="#links" id="links"></a>
 
 * [Treasuries](https://docs.web3treasuries.org/)
 * [Funding](https://funding.web3treasuries.org/)
