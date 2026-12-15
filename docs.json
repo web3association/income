@@ -12,13 +12,8 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Income",
-        "pages": [
-          "overview"
-        ]
-      },
+    "pages": [
+      "overview",
       {
         "group": "Income approaches",
         "pages": [
